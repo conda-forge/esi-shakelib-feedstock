@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.12"
-  version: "1.2.9"
+  version: "1.2.10"
 
 package:
   name: esi-shakelib
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/e/esi-shakelib/esi_shakelib-${{ version }}.tar.gz
-  sha256: 27cf3b8ce1e12562c70f253864417d79917889c1d45ef4e88ed83a1be042ff56
+  sha256: 116da3b4dd8b7db019173194c497535da090c59437cb1d4140d147be7f317031
 
 build:
   number: 0
