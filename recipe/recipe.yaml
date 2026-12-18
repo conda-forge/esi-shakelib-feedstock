@@ -13,7 +13,7 @@ source:
   sha256: 116da3b4dd8b7db019173194c497535da090c59437cb1d4140d147be7f317031
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
@@ -29,12 +29,12 @@ requirements:
     - esi-utils-colors >=1.0.3
     - esi-utils-vectors >=1.0.2
     - importlib-resources
-    - mapio >=0.8.8
+    - mapio >=0.8.13
     - cartopy >=0.22.0
     - gmpacket >=0.1.10
     - matplotlib-base >=3.8.0
     - numpy >=1.26,<2.5
-    - openquake.engine <=3.24.1
+    - openquake.engine <=3.26.2
     - numba
     - alpha-shapes >=1.0.0
     - pandas >=2.1.1
@@ -44,6 +44,9 @@ requirements:
     - scikit-image >=0.21.0
     - usgs-strec >=2.2.8
     - dill
+    - esi-utils-time
+    - defusedxml
+    - pyproj >=3.3.1
 
 tests:
   - python:
